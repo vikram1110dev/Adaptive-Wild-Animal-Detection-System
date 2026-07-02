@@ -1,0 +1,9 @@
+{
+  "ip": "10.23.45.32",
+  "armed": true,
+  "pattern": "/pattern?type=sos",
+  "sensitivity": 50,
+  "cooldown": 30,
+  "freq": 1000,
+  "dur": 500
+}

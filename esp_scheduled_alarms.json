@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1775543628694,
+    "time": "00:05",
+    "label": "test2",
+    "days": [],
+    "pattern": "/pattern?type=alert",
+    "enabled": true
+  }
+]

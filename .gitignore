@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.env
+venv/
+env/
+
+# YOLOv8 Training outputs
+runs/
+*.pt
+!yolov8n.pt
+
+# WildWatch runtime data
+detections/
+alerts_log.json
+datasets_meta.json
+class_settings.json
+
+# Dataset downloads (large)
+datasets_hub/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

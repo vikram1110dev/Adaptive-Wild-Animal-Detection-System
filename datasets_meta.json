@@ -1,0 +1,18 @@
+[
+  {
+    "id": "ds_1778630172087",
+    "name": "dataset_2550_v1.0_yolov5",
+    "source": "C:\\Users\\vikram\\Downloads\\dataset_2550_v1.0_yolov5.zip",
+    "classes": [
+      "raccoon"
+    ],
+    "notes": "Local import from dataset_2550_v1.0_yolov5.zip",
+    "imported": "2026-05-13T05:26:12.087066",
+    "status": "ready",
+    "enabled": false,
+    "local_path": "C:\\Users\\vikram\\Desktop\\wildwatch\\wildwatch\\datasets_hub\\raccoon",
+    "model_path": "C:\\Users\\vikram\\Desktop\\wildwatch\\wildwatch\\datasets_hub\\raccoon\\weights\\best.pt",
+    "data_yaml": "C:\\Users\\vikram\\Desktop\\wildwatch\\wildwatch\\datasets_hub\\raccoon\\args.yaml",
+    "conf": 0.09
+  }
+]
